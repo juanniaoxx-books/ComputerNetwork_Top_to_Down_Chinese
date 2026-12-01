@@ -1,6 +1,6 @@
 # 计算机网络：自顶向下方法 · 中文译注
 
-*Computer Networking: A Top-Down Approach*（第 8 版，James F. Kurose、Keith W. Ross 著）的逐章中文译注，用 MkDocs + Material 构建成可在线阅读的站点。
+*Computer Networking: A Top-Down Approach*（第 8 版，James F. Kurose、Keith W. Ross 著）的逐章中文译注，用 MkDocs + Material 构建成可在线阅读的站点
 
 - **8 章 · 65 节 · 约 32 万字**
 - **264 幅插图**（截自原书 PDF，保留英文标注）
