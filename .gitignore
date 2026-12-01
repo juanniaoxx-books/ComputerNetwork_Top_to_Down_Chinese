@@ -1,0 +1,16 @@
+.venv/
+site/
+work/
+__pycache__/
+*.pyc
+.DS_Store
+
+# 由 scripts/build_site.py 生成
+docs/chapters/
+docs/images/
+docs/contents.md
+docs/glossary.md
+
+# 原书 PDF 与返工前旧稿不入库
+*.pdf
+原翻译/

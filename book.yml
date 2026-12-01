@@ -1,0 +1,20 @@
+book:
+  title: 计算机网络：自顶向下方法
+  en_title: "Computer Networking: A Top-Down Approach"
+  edition: 第八版
+  authors: James F. Kurose、Keith W. Ross
+  publisher: Pearson, 2021
+  site_url: https://example.github.io/top-down/
+  repo: ""
+volumes:
+  - {"no": "第一卷", zh: "网络基础", en: "Foundations"}
+  - {"no": "第二卷", zh: "网络核心、链路与安全", en: "Core, Links, and Security"}
+chapters:
+  - {num: 1, src: c1.md, vol: 0, zh: 计算机网络与因特网, en: Computer Networks and the Internet}
+  - {num: 2, src: c2.md, vol: 0, zh: 应用层, en: Application Layer}
+  - {num: 3, src: c3.md, vol: 0, zh: 运输层, en: Transport Layer}
+  - {num: 4, src: c4.md, vol: 1, zh: 网络层：数据平面, en: "The Network Layer: Data Plane"}
+  - {num: 5, src: c5.md, vol: 1, zh: 网络层：控制平面, en: "The Network Layer: Control Plane"}
+  - {num: 6, src: c6.md, vol: 1, zh: 链路层与局域网, en: The Link Layer and LANs}
+  - {num: 7, src: c7.md, vol: 1, zh: 无线与移动网络, en: Wireless and Mobile Networks}
+  - {num: 8, src: c8.md, vol: 1, zh: 计算机网络中的安全, en: Security in Computer Networks}

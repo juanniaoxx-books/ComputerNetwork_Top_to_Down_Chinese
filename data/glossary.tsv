@@ -1,0 +1,497 @@
+en	zh	note	chapter
+access network	接入网	把端系统连到边缘路由器的网络	1
+bandwidth	带宽	频带宽度或链路速率（视语境）	1
+base station	基站	蜂窝网中的无线接入点	1
+botnet	僵尸网络	被控制的受感染主机群	1
+bottleneck link	瓶颈链路	路径上速率最小的链路	1
+circuit switching	电路交换	预留端到端资源	1
+client / server	客户机 / 服务器	按角色划分的两类端系统	1
+CMTS	电缆调制解调器端接系统	Cable Modem Termination System	1
+CO	中心局	Central Office	1
+communication link	通信链路	连接相邻节点的传输介质	1
+computer network	计算机网络	互联的计算设备与链路的集合	1
+congestion control	拥塞控制	根据网络状态调节发送速率	1
+content-provider network	内容提供商网络	如 Google 的私有网络	1
+datagram	数据报	网络层数据单元	1
+DNS	域名系统	Domain Name System	1
+DoS / DDoS	拒绝服务 / 分布式拒绝服务	Denial-of-Service	1
+DSL	数字用户线	Digital Subscriber Line	1
+DSLAM	DSL 接入复用器	DSL Access Multiplexer	1
+edge router	边缘路由器	端系统路径上的第一台路由器	1
+encapsulation	封装	逐层添加首部	1
+end-point authentication	端点鉴别	确认通信对方的身份	1
+end-to-end delay	端到端时延	各节点时延之和	1
+Ethernet	以太网	最流行的有线局域网技术	1
+FDM / TDM	频分复用 / 时分复用	Frequency / Time-Division Multiplexing	1
+flow control	流量控制	匹配发送方与接收方速率	1
+forwarding table	转发表	目的地址到出链路的映射	1
+frame	帧	链路层数据单元	1
+FTTH	光纤到户	Fiber To The Home	1
+HFC	混合光纤同轴	Hybrid Fiber Coax	1
+host / end system	主机 / 端系统	运行网络应用的设备	1
+IETF	因特网工程任务组	Internet Engineering Task Force	1
+instantaneous / average throughput	瞬时 / 平均吞吐量	即时速率 / $F/T$	1
+Internet	因特网	全球公共计算机网络，网络的网络	1
+IP spoofing	IP 欺骗	伪造 IP 源地址	1
+ISP	因特网服务提供商	Internet Service Provider	1
+IXP	因特网交换点	Internet Exchange Point	1
+LAN	局域网	Local Area Network	1
+link-layer switch	链路层交换机	工作到链路层的分组交换机	1
+malware	恶意软件	病毒、蠕虫、间谍软件等	1
+message	报文	应用层数据单元	1
+multi-homing	多宿	连接多个提供商	1
+ONT / OLT	光网络终端 / 光线路终端	Optical Network Terminator / Line Terminator	1
+output buffer / queue	输出缓冲 / 输出队列	链路发送侧的排队处	1
+packet	分组	网络层及以上数据的传输单元（本书语境）	1
+packet loss	分组丢失 / 丢包	队列满时被丢弃	1
+packet sniffer	分组嗅探器	被动复制经过的分组	1
+packet switch	分组交换机	转发分组的设备，含路由器与链路层交换机	1
+payload	有效载荷	来自上一层的数据	1
+peering	对等	同层 ISP 直接互联，通常免结算	1
+physical medium	物理媒体	导引或非导引的传输介质	1
+PON / AON	无源 / 有源光网络	Passive / Active Optical Network	1
+PoP	存在点	Point of Presence	1
+processing delay	处理时延	检查首部、查表等	1
+propagation delay	传播时延	$d/s$，比特在媒体中传播	1
+protocol layering	协议分层	把协议按层组织	1
+protocol stack	协议栈	各层协议的集合	1
+queuing delay	排队时延	在输出队列中等待	1
+RFC	请求评论	因特网标准文档	1
+router	路由器	工作到网络层的分组交换机	1
+routing protocol	路由选择协议	交换路由报文的协议	1
+segment	报文段	运输层数据单元	1
+service model	服务模型	某层向上层提供的服务	1
+store-and-forward	存储转发	收完整个分组再转发	1
+throughput	吞吐量	单位时间传输的数据量	1
+tier-1 ISP	一级 ISP	层次结构顶端、不向上付费	1
+traffic intensity	流量强度	$La/R$	1
+transmission delay	传输时延	$L/R$，把分组推上链路	1
+WiFi	WiFi	基于 IEEE 802.11	1
+accept()	accept()	为某客户机创建专用连接套接字	2
+AF_INET	AF_INET	IPv4 地址族（Python socket）	2
+authoritative DNS server	权威 DNS 服务器	负责回答某域查询的服务器	2
+bind()	bind()	把端口号绑定到套接字	2
+BitTorrent	BitTorrent	流行的 P2P 文件分发协议	2
+Bring Home	带回家式	在少数 IXP 部署大型集群的放置理念	2
+CDN	内容分发网络	Content Distribution Network	2
+chunk	块	BitTorrent 中对等方交换的等长数据块（约 256 KB）	2
+client-server	客户机-服务器	由常开服务器与客户机组成的体系结构	2
+cluster selection	集群选择	为客户机选择合适集群的策略	2
+connect()	connect()	客户机发起 TCP 连接	2
+DASH	基于 HTTP 的动态自适应流	Dynamic Adaptive Streaming over HTTP	2
+DHT	分布式哈希表	Distributed Hash Table	2
+distribution time	分发时间	把文件送达所有对等方所需的时间	2
+Enter Deep	深入式	在接入 ISP 内部部署集群的放置理念	2
+free-rider	搭便车者	只下载而不上传的用户	2
+geo-location	地理定位	把 IP 地址映射到地理位置	2
+HTTP	超文本传输协议	HyperText Transfer Protocol	2
+ICMP	因特网控制报文协议	Internet Control Message Protocol	2
+LDNS	本地 DNS 服务器	Local DNS Server	2
+listen()	listen()	服务器监听连接请求	2
+manifest file	清单文件	列出各版本 URL 与比特率的文件	2
+optimistically unchoked	乐观疏通	每 30 秒随机选出的试探对等方	2
+peer	对等方	P2P 中彼此直接通信的间歇连接主机	2
+peer-to-peer	对等体系结构	端系统之间直接通信、少依赖服务器的体系结构（P2P）	2
+port number	端口号	标识主机中某个套接字的数字	2
+pull strategy	拉取策略	缓存未命中时再取回内容的策略	2
+push caching	推送缓存	提前把内容推送到服务器的策略	2
+rarest first	最稀缺优先	BitTorrent 中优先请求稀缺块的策略	2
+RTT	往返时间	Round-Trip Time	2
+self-scalability	自扩展性	对等方越多、系统分发能力越强的特性	2
+SMTP	简单邮件传输协议	Simple Mail Transfer Protocol	2
+SOCK_DGRAM	SOCK_DGRAM	UDP 套接字类型	2
+SOCK_STREAM	SOCK_STREAM	TCP 套接字类型	2
+socket	套接字	应用进程与运输层之间的接口	2
+socket programming	套接字编程	用套接字 API 编写网络应用	2
+streaming video	流式视频	按需播放的预录视频	2
+TCP	传输控制协议	Transmission Control Protocol（面向连接）	2
+tit-for-tat	以牙还牙	BitTorrent 的互惠激励机制	2
+torrent	洪流	参与分发同一文件的全体对等方集合（BitTorrent 术语）	2
+tracker	追踪器	跟踪 torrent 参与者的基础设施节点	2
+UDP	用户数据报协议	User Datagram Protocol（无连接）	2
+unchoked	疏通	被选中接收数据的上传者	2
+well-known port number	知名端口号	与标准协议关联的端口	2
+acknowledgment number	确认号	期望的下一个字节序号	3
+AIMD	加性增、乘性减	Additive-Increase, Multiplicative-Decrease	3
+BBR	BBR	基于瓶颈带宽与 RTT 的拥塞控制	3
+choke packet	阻塞分组	路由器直接反馈拥塞	3
+congestion avoidance	拥塞避免	cwnd 每 RTT 增 1 MSS	3
+congestion window (cwnd)	拥塞窗口	限制未确认数据量	3
+connection-oriented	面向连接	通信前先建立连接状态	3
+cumulative acknowledgment	累积确认	确认到首个缺失字节	3
+CWR	拥塞窗口已减小	发送方对 ECN 的回应	3
+DCCP	数据报拥塞控制协议	Datagram Congestion Control Protocol	3
+DCQCN	数据中心量化拥塞通知	Data Center Quantized Congestion Notification	3
+DCTCP	数据中心 TCP	Data Center TCP	3
+delayed ACK	延迟 ACK	至多等待 500 ms	3
+DevRTT	RTT 偏差	SampleRTT 偏离 EstimatedRTT 的程度	3
+duplicate ACK	重复 ACK	再次确认已确认的字节	3
+ECE	ECN 回显比特	接收方把拥塞告知发送方	3
+ECN	显式拥塞通知	Explicit Congestion Notification	3
+EstimatedRTT	估计 RTT	SampleRTT 的加权平均	3
+EWMA	指数加权移动平均	Exponentially Weighted Moving Average	3
+fairness	公平性	均分瓶颈链路带宽	3
+fast recovery	快速恢复	三重重复 ACK 后的恢复	3
+fast retransmit	快速重传	收到三个重复 ACK 即重传	3
+FIN	结束标志	关闭连接	3
+full-duplex	全双工	双向同时传输	3
+HOL blocking	队头阻塞	Head-of-the-Line，队首阻塞拖累队列	3
+loss event	丢失事件	超时或收到三个重复 ACK	3
+MSS	最大报文段长度	Maximum Segment Size	3
+MTU	最大传输单元	Maximum Transmission Unit	3
+NextSeqNum	下一序号	下一个要发送字节的序号	3
+offered load	提供负载	原始数据与重传数据之和	3
+path MTU	路径 MTU	源到目的路径上的最小 MTU	3
+piggyback	捎带	确认随数据报文段携带	3
+QUIC	快速 UDP 因特网连接	Quick UDP Internet Connections	3
+RcvBuffer	接收缓冲大小	接收方分配的缓冲容量	3
+receive buffer	接收缓冲	接收方暂存数据	3
+receive window (rwnd)	接收窗口	接收缓冲空闲空间量	3
+retransmission timer	重传定时器	TCP 只维护一个	3
+RST	重置标志	无匹配套接字时回应	3
+SampleRTT	样本 RTT	单个报文段的往返时间样本	3
+SCTP	流控制传输协议	Stream Control Transmission Protocol	3
+self-clocking	自计时	用 ACK 的到达计时窗口增长	3
+send buffer	发送缓冲	发送方暂存数据	3
+SendBase	发送基序号	最老未确认字节的序号	3
+sequence number	序号	字节流中首字节的编号	3
+slow start	慢启动	cwnd 指数增长阶段	3
+ssthresh	慢启动阈值	丢失时 cwnd 的一半	3
+stream	流	应用级有序双向交付抽象	3
+SYN	同步标志	建立连接	3
+SYN cookies	SYN cookie	无状态的 SYN 泛洪防御	3
+SYN flood	SYN 泛洪攻击	半开连接耗尽服务器资源	3
+SYNACK	同步确认报文段	三次握手第二步	3
+TCP CUBIC	TCP CUBIC	立方函数探测带宽	3
+TCP Reno	TCP Reno	含快速恢复	3
+TCP Tahoe	TCP Tahoe	丢失后回到慢启动	3
+TCP Vegas	TCP Vegas	基于时延的拥塞控制	3
+Telnet	Telnet	远程登录协议（RFC 854）	3
+three-way handshake	三次握手	三个报文段建立连接	3
+TimeoutInterval	超时间隔	EstimatedRTT + 4·DevRTT	3
+address aggregation	地址聚合	单前缀通告多网络（路由汇总）	4
+anycast	任播	交付给组内任意主机	4
+AQM	主动队列管理	Active Queue Management	4
+best-effort service	尽力而为服务	因特网唯一的服务模型	4
+broadcast address	广播地址	255.255.255.255	4
+bufferbloat	缓冲膨胀	持续缓冲导致长时延	4
+CIDR	无类别域间路由	Classless Interdomain Routing	4
+classful addressing	有类别编址	A/B/C 类网络	4
+control plane	控制平面	决定路由如何计算、维护与下发的网络级逻辑	4
+controller	控制器	计算并分发转发表的远程组件	4
+crossbar switch	纵横式交换机	无阻塞互联网络	4
+data plane	数据平面	执行逐分组转发的部分	4
+default gateway	默认网关	第一跳路由器	4
+DHCP	动态主机配置协议	Dynamic Host Configuration Protocol	4
+dotted-decimal	点分十进制	a.b.c.d 记法	4
+DPI	深度分组检查	Deep Packet Inspection	4
+drop-tail	弃尾	缓冲满则丢弃到达分组	4
+end-to-end argument	端到端论点	功能放在端点	4
+FCFS / FIFO	先来先服务 / 先进先出	按到达顺序服务	4
+firewall	防火墙	隔离内部网络与因特网，控制报文进出	4
+flow table	流表	OpenFlow 的匹配加动作表	4
+forwarding	转发	路由器本地，分组从入接口转到出接口	4
+fragmentation	分片	大分组拆成小分组	4
+generalized forwarding	通用转发	多字段匹配转发	4
+header checksum	首部校验和	仅对 IP 首部计算	4
+ICANN	名称与数字地址分配机构	分配 IP 地址与域名	4
+IDS	入侵检测系统	Intrusion Detection System	4
+input port	输入端口	线路端接、链路层处理与查找	4
+interface	接口	主机/路由器与链路的边界	4
+IP	网际协议	Internet Protocol	4
+IPS	入侵防御系统	Intrusion Prevention System	4
+IPv4	网际协议第 4 版	32 位地址	4
+IPv6	网际协议第 6 版	128 位地址	4
+longest prefix matching	最长前缀匹配	选最具体的匹配表项	4
+match-plus-action	匹配加动作	通用转发抽象	4
+middlebox	中间盒	执行转发外功能的设备	4
+narrow waist	窄腰	网络层只有 IP 协议	4
+NAT	网络地址转换	Network Address Translation	4
+NFV	网络功能虚拟化	Network Functions Virtualization	4
+non-blocking	无阻塞	输出空闲即可到达	4
+OpenFlow	OpenFlow	控制器与交换机通信协议	4
+output port	输出端口	存储、调度与传输	4
+plug-and-play / zeroconf	即插即用 / 零配置	DHCP 的能力	4
+prefix	前缀	CIDR 化地址范围	4
+priority queuing	优先级排队	高优先级类先服务	4
+private address	私有地址	RFC 1918 保留地址	4
+RED	随机早期检测	Random Early Detection，一种 AQM	4
+round robin	循环（轮转）	各类轮流服务	4
+routing	路由选择	网络范围，确定端到端路径	4
+routing algorithm	路由选择算法	计算最小代价路径	4
+routing processor	路由选择处理器	执行控制平面功能	4
+SDN	软件定义网络	Software-Defined Networking	4
+SOHO	小型办公室 / 家庭办公室	Small Office Home Office	4
+subnet	子网	无路由器互联的网络	4
+subnet mask	子网掩码	/24 等斜杠记法	4
+switching fabric	交换结构	输入端口到输出端口的互联	4
+TCAM	三态内容可寻址存储器	Ternary Content Addressable Memory	4
+TOS	服务类型	Type of Service，含 ECN	4
+TTL	生存时间	time-to-live，条目过期时间	4
+tunneling	隧道	把 IPv6 封装进 IPv4 穿越	4
+WFQ	加权公平排队	Weighted Fair Queuing	4
+wildcard	通配符	如 128.119.\*.\*	4
+work-conserving	工作保持	有排队分组就不让链路空闲	4
+area	区域	OSPF 内的层次单元	5
+area border router	区域边界路由器	负责区域外路由	5
+AS-PATH	AS 路径属性	通告所经过的 AS 列表	5
+ASN	自治系统号	Autonomous System Number	5
+autonomous system	自治系统	AS，同一管理控制下的路由器组	5
+backbone area	主干区域	连接各区域的 OSPF 区域	5
+Bellman-Ford equation	Bellman-Ford 方程	DV 算法的核心递推式	5
+BGP	边界网关协议	Border Gateway Protocol	5
+control agent	控制代理	CA，与控制器通信、执行其命令	5
+count-to-infinity	无穷计数	DV 中坏消息传播慢的问题	5
+Dijkstra's algorithm	Dijkstra 算法	链路状态最短路径算法	5
+distance-vector (DV) algorithm	距离向量算法	分布式、迭代、异步算法	5
+eBGP	外部 BGP	external BGP，跨 AS 的会话	5
+echo request / reply	回显请求 / 应答	ping 所用类型 8/0	5
+flooding	洪泛	向所有路由器广播链路状态	5
+gateway router	网关路由器	AS 边缘、连其他 AS	5
+graph	图	$G=(N,E)$，节点与边的集合	5
+hot potato routing	热土豆路由	尽快以最小代价送出本 AS	5
+iBGP	内部 BGP	internal BGP，AS 内会话	5
+inter-AS routing protocol	域间路由协议	AS 间路由协议	5
+internal router	内部路由器	仅连本 AS 的主机与路由器	5
+intra-AS routing protocol	域内路由协议	AS 内路由协议	5
+IP-anycast	IP 任播	多台服务器共用同一 IP	5
+least-cost path	最小代价路径	代价之和最小的路径	5
+link cost	链路代价	边上的值，反映长度/速率/成本	5
+link-state (LS) algorithm	链路状态算法	基于全局信息的算法	5
+local preference	本地偏好	由 AS 策略决定的属性	5
+logically centralized control	逻辑集中式控制	由中心控制器计算并分发转发表	5
+managed device	被管理设备	被管理的网络设备	5
+managing server	管理服务器	网络运营中心的管理应用	5
+MIB	管理信息库	Management Information Base	5
+NETCONF	网络配置协议	Network Configuration Protocol	5
+network management	网络管理	监控、测试、配置与控制网络	5
+network management agent	网络管理代理	设备内与管理服务器通信的进程	5
+network-control application	网络控制应用	SDN 控制平面的“大脑”	5
+NEXT-HOP	下一跳属性	AS-PATH 起始接口的 IP 地址	5
+NOC	网络运营中心	Network Operations Center	5
+northbound interface	北向接口	控制器与应用之间	5
+OSPF	开放最短路径优先	Open Shortest Path First	5
+PDU	协议数据单元	Protocol Data Unit	5
+per-router control	逐路由器控制	每台路由器各自运行路由算法	5
+poisoned reverse	毒性逆转	对“反向路径”通告无穷大	5
+route	路由	BGP 中“前缀 + 属性”	5
+routing loop	路由环路	分组在两节点间往返	5
+routing policy	路由策略	选择性通告路由	5
+RPC	远程过程调用	Remote Procedure Call	5
+SDN controller	SDN 控制器	维护全网状态、编排转发	5
+SMI	管理信息结构	Structure of Management Information	5
+SNMP	简单网络管理协议	Simple Network Management Protocol	5
+southbound interface	南向接口	控制器与设备之间	5
+Traceroute	Traceroute 程序	用 ICMP 追踪路由	5
+trap message	陷阱报文	异步事件通知	5
+YANG	YANG	NETCONF 的数据建模语言	5
+802.1Q	802.1Q	带 VLAN 标签的扩展帧格式	6
+aging time	老化时间	条目超时被删除	6
+ARP	地址解析协议	Address Resolution Protocol	6
+ARP table	ARP 表	IP 到 MAC 的映射	6
+baseband	基带	物理媒体只承载以太网流量	6
+binary exponential backoff	二进制指数退避	冲突后随机退避	6
+blade	刀片	数据中心中的主机	6
+border router	边界路由器	连接数据中心与公网	6
+broadcast link	广播链路	多节点共享单一信道	6
+broadcast storm	广播风暴	广播帧泛滥导致网络崩溃	6
+carrier sensing	载波侦听	传输前先听信道	6
+CDMA	码分多址	Code Division Multiple Access	6
+channel partitioning	信道划分	TDM、FDM、CDMA 类协议	6
+checksum	校验和	运输层常用差错检测	6
+Clos network	Clos 网络	多级互联网络	6
+collision	冲突 / 碰撞	多帧同时传输互相干扰	6
+collision detection	冲突检测	传输中监听并中止	6
+CRC	循环冗余校验	Cyclic Redundancy Check	6
+CSMA	载波侦听多址接入	Carrier Sense Multiple Access	6
+CSMA/CD	带冲突检测的 CSMA	CSMA with Collision Detection	6
+data center	数据中心	容纳海量主机的设施	6
+DOCSIS	电缆数据服务接口规范	Data-Over-Cable Service Interface Specifications	6
+ECMP	等价多路径	Equal Cost Multi Path	6
+error detection and correction	差错检测与纠正	检测/纠正比特错误	6
+FDM	频分复用	Frequency-Division Multiplexing	6
+FEC	前向纠错	Forward Error Correction	6
+filtering	过滤	决定转发还是丢弃	6
+framing	成帧	把数据报封装进链路层帧	6
+generator	生成元	记为 G 的 r+1 比特模式	6
+hub	集线器	物理层广播设备	6
+label-switched router	标签交换路由器	按标签转发的 MPLS 路由器	6
+link	链路	相邻节点间的通信信道	6
+link layer	链路层	协议栈第 2 层	6
+load balancer	负载均衡器	均衡分发外部请求	6
+MAC	介质访问控制	Medium Access Control	6
+MAC address	MAC 地址	6 字节链路层地址	6
+mini-slot	微时隙	上行信道的时间片段	6
+modulo-2 arithmetic	模 2 运算	加法无进位、减法无借位	6
+MPLS	多协议标签交换	Multiprotocol Label Switching	6
+multiple access problem	多址接入问题	多个节点共享广播信道的接入协调	6
+multiple access protocol	多址接入协议	协调共享信道接入	6
+network adapter	网络适配器	实现链路层的芯片	6
+NIC	网络接口控制器	Network Interface Controller	6
+node	节点	运行链路层协议的设备	6
+parity check	奇偶校验	用奇偶比特检测错误	6
+plug-and-play	即插即用	无需人工配置	6
+point-to-point link	点对点链路	单发送者、单接收者	6
+polling protocol	轮询协议	主节点循环轮询	6
+polynomial code	多项式码	CRC 码的别名	6
+pure ALOHA	纯 ALOHA	非时隙、完全去中心化	6
+random access protocol	随机接入协议	ALOHA、CSMA 类协议	6
+RDMA	远程直接内存访问	Remote Direct Memory Access	6
+reliable delivery	可靠交付	无差错地移过链路	6
+repeater	中继器	重新生成信号的物理层设备	6
+self-learning	自学习	交换机自动建表	6
+slotted ALOHA	时隙 ALOHA	在时隙边界开始传输	6
+spanning tree	生成树	防广播帧循环的拓扑	6
+switch	交换机	二层存储转发分组交换机	6
+switch table	交换机表	MAC 地址到接口的映射	6
+switched LAN	交换式局域网	由交换机互联的局域网	6
+taking-turns protocol	轮流协议	轮询、令牌传递类	6
+TDM	时分复用	Time-Division Multiplexing	6
+token passing	令牌传递	用令牌协调接入	6
+TOR switch	架顶交换机	Top of Rack switch	6
+traffic engineering	流量工程	覆盖常规 IP 路由	6
+VLAN	虚拟局域网	Virtual Local Area Network	6
+VLAN trunking	VLAN 干线	干线上多 VLAN 复用	6
+VM	虚拟机	Virtual Machine	6
+VPN	虚拟专用网络	Virtual Private Network	6
+ad hoc network	自组网	无基站、主机自行组网	7
+adaptive modulation and coding	自适应调制与编码	按信道状况选择调制方式	7
+AP	接入点	Access Point	7
+association request / response	关联请求 / 响应帧	建立关联的握手	7
+beacon frame / scanning	信标帧 / 被动扫描 / 主动扫描	信标帧含 SSID 与 MAC；被动扫描侦听、主动扫描广播探询帧	7
+beamforming	波束成形	把信号对准接收者	7
+BER	误码率	Bit Error Rate	7
+Bluetooth	蓝牙	短距离无线技术	7
+BSS	基本服务集	Basic Service Set（802.11）	7
+cell	小区	蜂窝网络的地理覆盖单元	7
+cellular network	蜂窝网络	按小区划分覆盖的无线网络	7
+correspondent	通信对端	与移动设备通信的主机	7
+CSMA/CA	带冲突避免的载波侦听多路访问	CSMA with Collision Avoidance	7
+discontinuous reception	不连续接收	4G 的浅睡状态	7
+eMBB	增强移动宽带	Enhanced Mobile Broadband	7
+eNode-B	基站	4G LTE 的基站（evolved Node B）	7
+EPC	增强型分组核心	Enhanced Packet Core	7
+fading	衰落	信号强度在传播中起伏	7
+FHSS	跳频扩频	Frequency-Hopping Spread Spectrum	7
+GPS	全球定位系统	Global Positioning System	7
+GTP	GPRS 隧道协议	GPRS Tunneling Protocol	7
+handoff / handover	切换	改变到网络的接入点	7
+hidden terminal problem	隐藏终端问题	发送者彼此听不到、却在接收端冲突	7
+home / visited network	归属 / 拜访网络	用户订阅网络 / 漫游时接入网络	7
+home agent / foreign agent / foreign network	家乡代理 / 外地代理 / 外地网络	类似 HSS / MME / 拜访网络	7
+HSS	归属用户服务器	Home Subscriber Server	7
+IMSI	国际移动用户识别码	International Mobile Subscriber Identity	7
+indirect / direct routing	间接路由 / 直接路由	经归属网络转发 / 直达拜访网络	7
+infrastructure mode	基础设施模式	由基站提供全部网络服务	7
+interference	干扰	同频无线电源相互干扰	7
+IoT	物联网	Internet of Things	7
+IPX	IP 分组交换	Internet Protocol Packet eXchange	7
+local breakout	本地分流	从拜访网络直接外出	7
+local recovery	本地恢复	在无线链路处恢复误码	7
+LTE	长期演进	Long-Term Evolution	7
+MANET / VANET	移动 / 车载自组网	Mobile / Vehicular Ad hoc NETwork	7
+millimeter wave	毫米波	24–52 GHz 频段	7
+MIMO	多输入多输出	Multiple Input Multiple Output	7
+MME	移动性管理实体	Mobility Management Entity	7
+mMTC	大规模机器类型通信	Massive Machine Type Communications	7
+Mobile IP	移动 IP	RFC 5944	7
+multipath propagation	多径传播	反射波走不同路径造成信号模糊	7
+network infrastructure	网络基础设施	无线主机可能通信的更大网络	7
+NR	新空口	5G New Radio	7
+OFDM	正交频分复用	Orthogonal Frequency Division Multiplexing	7
+path loss	路径损耗	信号随距离扩散而衰减	7
+PDCP / RLC / MAC	分组数据汇聚 / 无线链路控制 / 媒体接入控制	LTE 链路层的三个子层	7
+permanent / care-of-address	永久地址 / 转交地址	归属网络地址 / 外地网络分配的地址	7
+power management	功率管理	节点在睡眠与唤醒间切换	7
+rate adaptation	速率自适应	按信道质量调整传输速率	7
+roaming	漫游	设备接入非归属网络	7
+RTS / CTS	请求发送 / 清除发送	Request / Clear To Send	7
+S-GW / P-GW	服务网关 / 分组数据网络网关	Serving / Packet Data Network Gateway	7
+SIFS / DIFS	短帧间间隔 / 分布式帧间间隔	Short Inter-frame Spacing / Distributed Inter-frame Space	7
+SIM	用户身份模块	Subscriber Identity Module	7
+SNR	信噪比	Signal-to-Noise Ratio	7
+split-connection	分连接	把端到端连接拆成两段	7
+SSID	服务集标识符	Service Set Identifier	7
+TEID	隧道端点标识符	Tunnel Endpoint IDentifier	7
+triangle routing	三角路由	间接路由的绕远问题	7
+UE	用户设备	User Equipment，即移动设备	7
+UPF / AMF / SMF	用户面 / 接入与移动性管理 / 会话管理功能	5G 核心网的三个网络功能	7
+URLLC	超可靠低时延通信	Ultra Reliable Low-Latency Communications	7
+wireless host	无线主机	运行应用的端系统设备	7
+wireless link	无线链路	主机与基站/主机间的无线通信链路	7
+WLAN	无线局域网	Wireless LAN，IEEE 802.11	7
+WPAN / piconet	无线个人区域网 / 微微网	Wireless Personal Area Network	7
+Advanced Encryption Standard	高级加密标准	AES；128 比特块	8
+anomaly-based IDS	异常式 IDS	检测统计异常流量	8
+application gateway	应用网关	基于应用数据做决策	8
+Authentication and Key Agreement	认证与密钥协商	AKA；4G/5G 认证协议	8
+Authentication Header	认证头	AH；源认证与完整性	8
+authentication key	认证密钥	计算 MAC 的共享秘密 $s$	8
+authentication server	认证服务器	AS；负责认证移动设备	8
+block cipher	分组密码	按 $k$ 比特块加密	8
+Caesar cipher	凯撒密码	按偏移 $k$ 替换字母	8
+Certification Authority	认证中心	CA；核实身份、签发证书	8
+chosen-plaintext attack	选择明文攻击	可自选明文并获其密文	8
+Cipher Block Chaining	密码分组链接	CBC；用上一块密文作“随机数”	8
+ciphertext	密文	加密后的报文	8
+ciphertext-only attack	唯密文攻击	仅有密文时的破解	8
+confidentiality	机密性	只有发送者与预期接收者能读懂报文	8
+cryptographic hash function	密码散列函数	抗碰撞的散列函数	8
+cryptography	密码学	加密与解密数据的技术	8
+Data Encryption Standard	数据加密标准	DES；64 比特块、56 比特密钥	8
+demilitarized zone	非军事区	DMZ；低安全区域	8
+Diffie-Hellman	Diffie-Hellman 密钥交换	DH；协商共享密钥	8
+digital signature	数字签名	用私钥签署报文（或其散列）	8
+EAP over LAN	局域网上的 EAP	EAPoL	8
+Encapsulation Security Payload	封装安全载荷	ESP；再加机密性	8
+Encrypted Master Secret	加密主密钥	EMS	8
+Extensible Authentication Protocol	可扩展认证协议	EAP	8
+four-way handshake	四次握手	WPA 的核心认证协议	8
+hash function	散列函数	把输入映射为定长串	8
+HMAC	散列报文认证码	带密钥的散列 MAC	8
+home subscriber service	归属用户服务	HSS	8
+Initialization Vector	初始化向量	IV；CBC 中首个随机块	8
+International Mobile Subscriber Identity	国际移动用户识别码	IMSI	8
+Internet Key Exchange	因特网密钥交换	IKE；自动创建 SA	8
+intrusion detection system	入侵检测系统	IDS；深度检测并发出警报	8
+intrusion prevention system	入侵防御系统	IPS；过滤可疑流量	8
+IP security	IP 安全协议	IPsec；网络层安全	8
+known-plaintext attack	已知明文攻击	已知部分（明文, 密文）配对	8
+Master Secret	主密钥	MS；TLS 会话的主密钥	8
+MD5 / SHA-1	散列算法	128 比特 / 160 比特摘要	8
+message authentication code	报文认证码	MAC；$H(m+s)$	8
+message integrity	报文完整性	报文在传输途中未被篡改	8
+mobility management entity	移动性管理实体	MME	8
+modulo-n arithmetic	模 $n$ 算术	取除以 $n$ 的余数运算	8
+monoalphabetic cipher	单码替代密码	字母一一替换	8
+mutual authentication	相互认证	双方彼此认证	8
+nonce	现时值（一次性数）	协议一生只使用一次的值	8
+operational security	运行安全	保护组织网络免受攻击	8
+packet filter	分组过滤器	孤立检查每条数据报	8
+plaintext / cleartext	明文 / 明码文本	报文的原始形式	8
+playback attack	回放攻击	重放已记录报文冒充他人	8
+polyalphabetic encryption	多码替代加密	用多个单码密码按位置加密	8
+Pre-Master Secret	预主密钥	PMS；握手时协商的密钥	8
+Pretty Good Privacy	相当好的隐私	PGP；安全电子邮件方案	8
+public key / private key	公钥 / 私钥	公钥公开，私钥仅持有人知晓	8
+public key certification	公钥认证	证明公钥属于某实体	8
+Public Key Infrastructure	公钥基础设施	PKI	8
+RADIUS / DIAMETER	认证协议	AP 与 AS 之间的封装协议	8
+record	记录	TLS 的数据/握手单位	8
+RSA	RSA 公钥密码算法	Rivest–Shamir–Adleman	8
+Secure Sockets Layer	安全套接层	SSL；TLS 的前身	8
+security association	安全关联	SA；单向逻辑连接	8
+Security Association Database	安全关联数据库	SAD；存 SA 状态信息	8
+Security Parameter Index	安全参数索引	SPI；标识 SA 的 32 比特值	8
+Security Policy Database	安全策略数据库	SPD；指明如何处理数据报	8
+session key	会话密钥	加密数据本身的对称密钥	8
+signature-based IDS	签名式 IDS	匹配已知攻击签名	8
+Snort	Snort IDS 系统	公有领域开源 IDS	8
+stateful filter	有状态过滤器	跟踪 TCP 连接状态	8
+symmetric key	对称密钥	双方共享同一密钥且保密	8
+Transport Layer Security	传输层安全	TLS；增强 TCP 的安全协议	8
+truncation attack	截断攻击	提前终止会话	8
+virtual private network	虚拟专用网络	VPN	8
+web of trust	信任网	PGP 的公钥认证机制	8
+WiFi Protected Access	WiFi 保护接入	WPA / WPA2 / WPA3	8
+Wired Equivalent Privacy	有线等效保密	WEP；早期 802.11 安全（已弃用）	8
