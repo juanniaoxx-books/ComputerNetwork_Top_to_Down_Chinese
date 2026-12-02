@@ -324,7 +324,9 @@ body {
 /* ---------- 5. 表格 ---------- */
 .md-typeset table:not([class]) {
   display: table;
-  width: 100%;
+  /* 按内容宽度居中；超宽时最多占满正文宽度 */
+  width: fit-content;
+  max-width: 100%;
   border-collapse: collapse;
   border: none;
   border-top: 1.6px solid var(--book-ink);
@@ -333,7 +335,7 @@ body {
   font-size: 14.6px;
   line-height: 1.7;
   box-shadow: none;
-  margin: 1.8em 0;
+  margin: 1.8em auto;
 }
 
 .md-typeset table:not([class]) th {
