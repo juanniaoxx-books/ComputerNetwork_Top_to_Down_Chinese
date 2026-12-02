@@ -322,6 +322,16 @@ body {
 }
 
 /* ---------- 5. 表格 ---------- */
+/* Material 会给每张表套一层 inline-block 的 .md-typeset__table，
+   只改 table 的 margin 无法绕过这层收缩包裹，必须让包裹层一起居中 */
+.md-typeset__table {
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .md-typeset table:not([class]) {
   display: table;
   /* 按内容宽度居中；超宽时最多占满正文宽度 */
