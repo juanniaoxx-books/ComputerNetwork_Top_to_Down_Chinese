@@ -2,6 +2,7 @@
  * - 正文字号调节（A A A，记忆在 localStorage）
  * - 顶部阅读进度条
  * - 插图点击放大
+ * - 右下角「回到顶部」小圆钮
  * - 页头「四卷 / 附录」下拉菜单
  */
 (function () {
@@ -101,6 +102,47 @@
     });
   }
 
+  function buildBackTop() {
+    var btn = document.querySelector(".book-top");
+    if (!btn) {
+      btn = document.createElement("button");
+      btn.type = "button";
+      btn.className = "book-top";
+      btn.title = "回到页面顶部";
+      btn.setAttribute("aria-label", "回到页面顶部");
+      btn.innerHTML =
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" aria-hidden="true">' +
+        '<path fill="currentColor" d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8z"/></svg>';
+      btn.addEventListener("click", function () {
+        var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+        window.scrollTo({ top: 0, behavior: reduce ? "auto" : "smooth" });
+      });
+      document.body.appendChild(btn);
+    }
+
+    function update() {
+      var top = window.scrollY || document.documentElement.scrollTop || 0;
+      var limit = Math.max(480, window.innerHeight * 0.9);
+      btn.classList.toggle("is-on", top > limit);
+    }
+
+    if (!document.body.dataset.topBound) {
+      document.body.dataset.topBound = "1";
+      var ticking = false;
+      window.addEventListener("scroll", function () {
+        if (!ticking) {
+          ticking = true;
+          window.requestAnimationFrame(function () {
+            ticking = false;
+            update();
+          });
+        }
+      }, { passive: true });
+      window.addEventListener("resize", update);
+    }
+    update();
+  }
+
   function buildDropdowns() {
     var drops = document.querySelectorAll(".booknav-drop");
     if (!drops.length) { return; }
@@ -132,6 +174,7 @@
     buildFontCtl();
     buildProgress();
     buildZoom();
+    buildBackTop();
     buildDropdowns();
   }
 
