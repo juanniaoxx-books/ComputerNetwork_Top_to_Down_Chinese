@@ -4,7 +4,7 @@
 # ---------------------------------------------------------------------------
 site_name: 计算机网络：自顶向下方法
 # 部署前请改成你的 GitHub Pages 地址，例如 https://<user>.github.io/<repo>/
-site_url: https://example.github.io/top-down/
+site_url: https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/
 # 可选：右上角仓库链接
 # repo_url: https://github.com/<user>/<repo>
 # repo_name: <user>/<repo>
@@ -98,7 +98,7 @@ nav:
 extra:
   generator: false
   homepage: .
-  repo: 
+  repo: https://github.com/juanniaoxx/ComputerNetwork_Top_to_Down_Chinese
   # BOOKNAV:START
   booknav:
     - text: 首页

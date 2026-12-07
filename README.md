@@ -1,75 +1,72 @@
-# 计算机网络：自顶向下方法 · 中文译注
+# 计算机网络：自顶向下方法
 
-*Computer Networking: A Top-Down Approach*（第 8 版，James F. Kurose、Keith W. Ross 著）的逐章中文译注，用 MkDocs + Material 构建成可在线阅读的站点
+**Computer Networking: A Top-Down Approach**
 
-- **8 章 · 65 节 · 约 32 万字**
-- **264 幅插图**（截自原书 PDF，保留英文标注）
-- **496 条术语**，集中收录于附录术语表
-- 译文以早期译稿为底稿，按体例逐条返工；审阅记录见 [原翻译审阅报告](docs/review.md)
+中文译注 · James F. Kurose、Keith W. Ross · Pearson, 2021 · 第八版
 
-> 译文仅供学习交流，原书版权归作者与 Pearson 所有。仓库不包含原书 PDF。
+[书库首页](https://juanniaoxx.github.io/CS-Books-Chinese/) · [开始阅读](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/) · [完整目录](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/contents/) · [术语表](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/glossary/) · [GitHub 源码](https://github.com/juanniaoxx/ComputerNetwork_Top_to_Down_Chinese)
 
-## 目录结构
+> 自顶向下从应用层走到链路层，图解协议与网络设计，配 MathJax 公式。
 
-```text
-c1.md … c8.md        各章译文源文件（MkDocs 章节页由脚本生成）
-book.yml             卷与章的注册表（章节标题、卷归属）
-mkdocs.yml           站点配置（nav 由 scripts/build_site.py 写入）
-images/chNN/         各章插图（fig-N-M.png）
-data/glossary.tsv    全书术语表（en / zh / note / chapter）
-docs/
-  index.md           首页
-  about.md           关于本书
-  review.md          原翻译审阅报告
-  assets/            样式、脚本、字体
-  chapters/          构建时生成：章节页
-  images/            构建时生成：插图副本
-overrides/           Material 主题覆写
-scripts/
-  build_site.py      生成章节页、目录、术语表、导航
-  check_links.py     校验站内链接与锚点
-  extract_pdf.py     按章抽取英文原文（需自备 PDF）
-  crop_figures.py    从 PDF 裁切插图（需自备 PDF）
-.github/workflows/   构建并发布到 GitHub Pages
-```
+## 导读
 
-## 本地预览
+Kurose 与 Ross 的《计算机网络：自顶向下方法》从应用层开始，沿着应用层—运输层—网络层—链路层—无线与安全的顺序讲网络。它先建立「应用需要什么」，再向下追问「协议如何实现」，让抽象的分层模型和具体的 HTTP、TCP、IP、以太网案例互相印证。
 
-```bash
-python3 -m venv .venv
-.venv/bin/pip install -r requirements.txt
+第 8 版增加了软件定义网络、5G、网络安全等新内容。本译本保留原书图表与编号，公式以 MathJax 渲染，适合课程学习，也适合作为协议栈的案头参考。
 
-.venv/bin/mkdocs build --strict            # 构建（钩子会自动生成章节页与插图）
-.venv/bin/python scripts/check_links.py    # 0 缺失链接、0 缺失锚点
-.venv/bin/mkdocs serve                     # http://127.0.0.1:8000/
-```
+**适合读者**：网络课程学生、准备网络方向面试的读者；想系统理解协议栈与网络设计的开发者。
 
-> `docs/chapters/`、`docs/images/`、`docs/contents.md`、`docs/glossary.md` 是生成物，不入库。`mkdocs.yml` 注册了 `scripts/mkdocs_generate.py` 钩子，构建/预览前会自动补齐，所以全新克隆直接跑 `mkdocs` 即可。
->
-> 改动 `book.yml` 的卷章结构或首页统计后，运行 `python scripts/build_site.py` 同步导航与数字。
+**阅读建议**
 
-## 章节
+- 按章顺序读：第 1–3 章建立总览并进入应用层、运输层。
+- 第 4–6 章网络层与链路层，第 7–8 章无线与安全。
+- 每章结合原书实验与抓包练习效果更好；术语表可查中英文缩写。
 
-| 卷 | 章 | 标题 |
-| --- | --- | --- |
-| 第一卷 网络基础 | 1 | 计算机网络与因特网 |
-| | 2 | 应用层 |
-| | 3 | 运输层 |
-| 第二卷 网络核心、链路与安全 | 4 | 网络层：数据平面 |
-| | 5 | 网络层：控制平面 |
-| | 6 | 链路层与局域网 |
-| | 7 | 无线与移动网络 |
-| | 8 | 计算机网络中的安全 |
+## 内容概览
 
-## 发布到 GitHub Pages
+正文第 1–8 章；习题、Wireshark 实验与编程作业未译。
 
-1. 把仓库推送到 GitHub 的 `main` 分支；
-2. 修改 `mkdocs.yml` 的 `site_url`（以及 `extra.repo`）为本仓库地址；
-3. 仓库 Settings → Pages → Source 选择 **GitHub Actions**；
-4. 推送后 `.github/workflows/deploy.yml` 会自动构建并发布。
+| 卷 | 主题 | 范围 | 篇数 |
+| --- | --- | --- | --- |
+| 第一卷 | 网络基础 | 第 1–3 章 | 3 |
+| 第二卷 | 网络核心、链路与安全 | 第 4–8 章 | 5 |
 
-## 说明
+<details>
+<summary>展开完整章目（8 篇）</summary>
 
-- 正文止于各章小结，不译习题、Wireshark 实验与编程作业。
-- 图、表编号沿用原书；公式使用 LaTeX，由页面中的 MathJax 渲染（依赖 CDN）。
-- 如需重新抽取原文或裁图，请自备原书 PDF，运行 `scripts/extract_pdf.py`、`scripts/crop_figures.py`。
+**第一卷　网络基础**
+
+- 第 1 章　计算机网络与因特网
+- 第 2 章　应用层
+- 第 3 章　运输层
+
+**第二卷　网络核心、链路与安全**
+
+- 第 4 章　网络层：数据平面
+- 第 5 章　网络层：控制平面
+- 第 6 章　链路层与局域网
+- 第 7 章　无线与移动网络
+- 第 8 章　计算机网络中的安全
+
+</details>
+
+## 译本特色
+
+- 8 章、65 节，自顶向下覆盖应用层到链路层与安全。
+- 264 幅原书插图，公式以 MathJax 渲染。
+- 术语首次出现写作「中文（English）」，书末[术语表](https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/glossary/)收录 496 条。
+- 全文可检索，支持浅色/深色模式、字号调节与阅读进度；插图可点击放大；代码块可一键复制。
+
+## 书库导航
+
+同一书架上的全部书目：
+
+| 分类 | 书目 |
+| --- | --- |
+| 系统与底层 | [操作系统：三个简单部分](https://juanniaoxx.github.io/OSTEP_Chinese/) · [UNIX 环境高级编程](https://juanniaoxx.github.io/APUN-Chinese/) · [Linux/UNIX 系统编程接口](https://juanniaoxx.github.io/Linux-UNIX-/) |
+| C++ 语言与工程 | [C++ Primer 第 5 版](https://juanniaoxx.github.io/C-Primer_Chinese/) · [Effective C++ 双卷中文译注](https://juanniaoxx.github.io/Effective-morden-C-Chinese-Version/) · [C++ 模板：完整指南](https://juanniaoxx.github.io/Cpp_Templates-Chinese-Version/) · [C++ 并发编程实战](https://juanniaoxx.github.io/C-Concurrency-in-Action-Chinese-Version/) · [STL源码剖析](https://juanniaoxx.github.io/STL-/) |
+| 数据、网络与算法 | [数据库系统概念](https://juanniaoxx.github.io/CMU15445_Book/) · [数据密集型应用系统设计](https://juanniaoxx.github.io/DDIA-Chinese/) · **计算机网络：自顶向下方法** · [破解编程面试：189 道编程题与解答](https://juanniaoxx.github.io/CTCI-Chinese-Version/) |
+
+## 版权说明
+
+本书译文仅供学习交流。原书版权归 James F. Kurose、Keith W. Ross 与 Pearson, 2021 所有，请勿用于商业用途。
