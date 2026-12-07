@@ -4,8 +4,8 @@ book:
   edition: 第八版
   authors: James F. Kurose、Keith W. Ross
   publisher: Pearson, 2021
-  site_url: https://juanniaoxx.github.io/ComputerNetwork_Top_to_Down_Chinese/
-  repo: https://github.com/juanniaoxx/ComputerNetwork_Top_to_Down_Chinese
+  site_url: https://juanniaoxx-books.github.io/ComputerNetwork_Top_to_Down_Chinese/
+  repo: https://github.com/juanniaoxx-books/ComputerNetwork_Top_to_Down_Chinese
 volumes:
   - {"no": "第一卷", zh: "网络基础", en: "Foundations"}
   - {"no": "第二卷", zh: "网络核心、链路与安全", en: "Core, Links, and Security"}
