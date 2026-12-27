@@ -201,5 +201,6 @@ extra_css:
 
 extra_javascript:
   - assets/js/book.js
+  - assets/js/footnote.js
   - assets/js/chapter-redirect.js
   - https://unpkg.com/mathjax@3/es5/tex-mml-chtml.js
